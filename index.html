@@ -1,177 +1,332 @@
 <!DOCTYPE html>
 <html lang="ro">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Scroll Smart – învață să folosești conținutul digital echilibrat și să-ți protejezi atenția.">
-  <title>Scroll Smart | Pauză. Gândește. Alege.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scroll Smart | Controlează scroll-ul</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
 </head>
 <body>
-  <div class="page-glow glow-one"></div>
-  <div class="page-glow glow-two"></div>
-  <header class="site-header">
-    <a class="brand" href="#acasa" aria-label="Scroll Smart, pagina principală">
-      <span class="brand-mark">S<span>.</span></span>
-      <span>scroll<span class="brand-light">smart</span></span>
-    </a>
-    <nav class="main-nav" aria-label="Navigare principală">
-      <a href="#descopera">Descoperă</a>
-      <a href="#obiceiuri">10 obiceiuri</a>
-      <a href="#longform">Long-form</a>
-      <a href="#quiz">Quiz</a>
+
+<header>
+    <nav class="container">
+        <a class="logo" href="#acasa">SCROLL<span>SMART</span></a>
+        <div class="nav-links">
+            <a href="#short-form">Short-form</a>
+            <a href="#solutii">Soluții</a>
+            <a href="#long-form">Long-form</a>
+            <a href="#quiz">Quiz</a>
+        </div>
     </nav>
-    <a class="header-cta" href="#quiz">Începe quizul <span>↗</span></a>
-  </header>
+</header>
 
-  <main>
-    <section class="hero section-wrap" id="acasa">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> GHID PENTRU O VIAȚĂ DIGITALĂ ECHILIBRATĂ</div>
-        <h1>Tu controlezi<br><span>scroll-ul.</span></h1>
-        <p class="hero-lead">Videoclipurile scurte sunt distractive. Dar atunci când derularea nu se mai oprește, timpul, atenția și somnul pot avea de suferit. Învață să alegi conștient ce, cât și când urmărești.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#descopera">Explorează ghidul <span>↓</span></a>
-          <a class="button button-quiet" href="#quiz">Testează-ți cunoștințele <span>↗</span></a>
+<main>
+    <section class="hero" id="acasa">
+        <div class="container">
+            <span class="tag">🚀 MISIUNEA TA DIGITALĂ</span>
+            <h1>Controlează scroll-ul.<br>
+                <span>Descoperă mai mult.</span>
+            </h1>
+            <p>Internetul este plin de posibilități.
+                Învață să alegi conținutul care te ajută
+                să crești, să înveți și să te bucuri de timpul tău.
+            </p>
+            <a class="button" href="#short-form">
+                Începe aventura ↓
+            </a>
+
+            <div class="stats">
+                <div><strong>15</strong>Întrebări interactive</div>
+                <div><strong>30–60s</strong>Timp de gândire</div>
+                <div><strong>150</strong>Puncte disponibile</div>
+            </div>
         </div>
-        <div class="hero-note"><span class="note-icon">✦</span> Nu trebuie să renunți la tehnologie. Învață să o folosești în avantajul tău.</div>
-      </div>
-      <div class="hero-art" aria-label="Ilustrație decorativă despre echilibrul digital">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="phone-card">
-          <div class="phone-top"><span></span><span></span><span></span></div>
-          <div class="phone-screen">
-            <div class="screen-label">TIMPUL TĂU, ALEGEREA TA</div>
-            <div class="screen-play">▶</div>
-            <div class="screen-lines"><i></i><i></i><i></i></div>
-            <div class="screen-progress"><span></span></div>
-            <div class="screen-caption">O pauză mică<br>face o diferență mare.</div>
-          </div>
-        </div>
-        <div class="floating-chip chip-focus"><span>◎</span><div><b>Focus mode</b><small>Activat</small></div></div>
-        <div class="floating-chip chip-break"><span>☀</span><div><b>Pauză reală</b><small>Mișcare • odihnă</small></div></div>
-        <div class="hero-spark spark-one">✳</div><div class="hero-spark spark-two">✦</div>
-      </div>
     </section>
 
-    <section class="stats-strip section-wrap" aria-label="Ideile principale">
-      <div><strong>01</strong><span>Observă-ți<br>obiceiurile</span></div>
-      <div><strong>02</strong><span>Înțelege-ți<br>atenția</span></div>
-      <div><strong>03</strong><span>Alege cu<br>intenție</span></div>
-      <div class="strip-message">Mai mult control.<br><b>Mai mult timp pentru tine.</b></div>
-    </section>
+    <section class="container section" id="short-form">
+        <span class="section-label">CAPITOLUL 01</span>
+        <h2>🧠 Ce se întâmplă când derulezi prea mult?</h2>
+        <p class="subtitle">
+            Descoperă cum consumul excesiv de videoclipuri
+            scurte îți poate influența viața de zi cu zi.
+        </p>
 
-    <section class="content-section section-wrap" id="descopera">
-      <div class="section-heading">
-        <div><div class="eyebrow">ÎNȚELEGE ÎNAINTE SĂ DERULEZI</div><h2>Ce se întâmplă când<br>scroll-ul devine automat?</h2></div>
-        <p>Conținutul scurt nu este automat rău. Contează felul în care îl folosești și dacă îți mai rămâne timp pentru activitățile importante.</p>
-      </div>
-      <div class="three-cards">
-        <article class="info-card card-purple">
-          <div class="card-icon">◉</div><div class="card-number">01 / ATENȚIE</div>
-          <h3>Schimbări rapide</h3>
-          <p>Clipurile se succed repede și oferă mereu ceva nou. Dacă treci continuu de la un stimul la altul, poate deveni mai greu să rămâi concentrat pe o activitate mai lungă, precum cititul sau tema.</p>
-          <span class="card-foot">Exersează concentrarea în pași mici ↗</span>
-        </article>
-        <article class="info-card card-mint">
-          <div class="card-icon">◷</div><div class="card-number">02 / TIMP</div>
-          <h3>Minutele se adună</h3>
-          <p>Un clip durează puțin, dar următorul pornește imediat. Fără o limită stabilită, poți petrece mai mult timp decât ai planificat și poți amâna alte lucruri.</p>
-          <span class="card-foot">Stabilește o limită înainte ↗</span>
-        </article>
-        <article class="info-card card-peach">
-          <div class="card-icon">☾</div><div class="card-number">03 / ODIHNĂ</div>
-          <h3>Pauzele contează</h3>
-          <p>Folosirea telefonului chiar înainte de culcare poate întârzia ora de somn. Notificările și clipurile captivante te pot face să amâni momentul în care te odihnești.</p>
-          <span class="card-foot">Lasă ecranul deoparte seara ↗</span>
-        </article>
-      </div>
-      <div class="balanced-note"><span>✦</span><p><b>Important:</b> efectele diferă de la o persoană la alta. Scopul nu este să demonizăm videoclipurile scurte, ci să observăm când ne ajută și când ne întrerup activitățile.</p></div>
-    </section>
+        <div class="cards">
+            <article class="card">
+                <div class="emoji">🎯</div>
+                <h3>1. Atenția</h3>
+                <p>Schimbarea rapidă a subiectelor poate
+                    încuraja un consum fragmentat de informații.
+                    Întreruperile dese pot îngreuna concentrarea
+                    asupra unei activități mai lungi.</p>
+            </article>
 
-    <section class="habits-section" id="obiceiuri">
-      <div class="section-wrap">
-        <div class="section-heading habits-heading">
-          <div><div class="eyebrow">MICILE ALEGERI CONTEAZĂ</div><h2>10 idei pentru un<br><span>scroll mai smart.</span></h2></div>
-          <p>Nu trebuie să le aplici pe toate dintr-o dată. Alege una sau două și transformă-le în obiceiuri.</p>
+            <article class="card">
+                <div class="emoji">📚</div>
+                <h3>2. Învățarea</h3>
+                <p>Un videoclip scurt poate introduce o idee,
+                    dar nu oferă întotdeauna suficiente explicații.
+                    Învățarea profundă necesită context,
+                    exercițiu și timp.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">🧩</div>
+                <h3>3. Memoria</h3>
+                <p>Când treci imediat la următorul videoclip,
+                    ai mai puțin timp să reflectezi la informația
+                    anterioară. Repetarea și aplicarea ideilor
+                    te pot ajuta să le reții.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">⏳</div>
+                <h3>4. Pierderea timpului</h3>
+                <p>Derularea continuă și recomandările automate
+                    pot transforma câteva minute într-o sesiune
+                    mult mai lungă decât ai planificat.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">🌙</div>
+                <h3>5. Somnul</h3>
+                <p>Vizionarea clipurilor până târziu poate
+                    amâna ora de culcare. Odihna insuficientă
+                    poate afecta atenția și energia din ziua următoare.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">⚡</div>
+                <h3>6. Recompensele rapide</h3>
+                <p>Clipurile noi oferă mereu ceva diferit.
+                    Dacă te obișnuiești să cauți permanent
+                    noutatea, activitățile mai lente pot părea
+                    uneori mai puțin interesante.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">📝</div>
+                <h3>7. Amânarea temelor</h3>
+                <p>Atunci când scroll-ul ocupă timpul destinat
+                    temelor, poți ajunge să lucrezi în grabă
+                    sau să ai mai puțin timp pentru învățare.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">🔍</div>
+                <h3>8. Dezinformarea</h3>
+                <p>Un clip scurt poate omite contextul unei
+                    afirmații. Numărul de aprecieri nu dovedește
+                    că informația este adevărată.
+                    Verifică sursele înainte să o distribui.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">🤝</div>
+                <h3>9. Timpul cu ceilalți</h3>
+                <p>Consumul excesiv poate ocupa timpul
+                    destinat prietenilor, familiei, sportului
+                    și activităților care îți fac plăcere.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">🌱</div>
+                <h3>10. Obiceiurile pe termen lung</h3>
+                <p>Dacă scroll-ul înlocuiește frecvent somnul,
+                    studiul și mișcarea, efectele se pot acumula.
+                    Obiceiurile digitale pot fi însă schimbate
+                    treptat, prin alegeri conștiente.</p>
+            </article>
         </div>
-        <div class="tips-grid">
-          <article class="tip"><span>01</span><div><h3>Stabilește o limită</h3><p>Decide dinainte cât timp vrei să petreci pe aplicație.</p></div></article>
-          <article class="tip"><span>02</span><div><h3>Oprește redarea automată</h3><p>Fă o pauză între clipuri și alege conștient dacă mai continui.</p></div></article>
-          <article class="tip"><span>03</span><div><h3>Ține telefonul departe la teme</h3><p>Redu tentația de a verifica notificările la fiecare câteva minute.</p></div></article>
-          <article class="tip"><span>04</span><div><h3>Dezactivează notificările inutile</h3><p>Păstrează doar alertele care chiar sunt importante.</p></div></article>
-          <article class="tip"><span>05</span><div><h3>Protejează-ți somnul</h3><p>Stabilește o oră la care lași telefonul deoparte seara.</p></div></article>
-          <article class="tip"><span>06</span><div><h3>Fă pauze fără ecran</h3><p>Ridică-te, întinde-te, privește pe fereastră sau ieși puțin afară.</p></div></article>
-          <article class="tip"><span>07</span><div><h3>Alege ce urmărești</h3><p>Urmărește conținut care te învață ceva sau te inspiră.</p></div></article>
-          <article class="tip"><span>08</span><div><h3>Verifică-ți timpul petrecut online</h3><p>Folosește raportul de utilizare al telefonului ca să-ți observi obiceiurile.</p></div></article>
-          <article class="tip"><span>09</span><div><h3>Înlocuiește, nu doar elimina</h3><p>Alege o activitate plăcută: sport, desen, lectură sau timp cu prietenii.</p></div></article>
-          <article class="tip"><span>10</span><div><h3>Vorbește cu cineva de încredere</h3><p>Cere ajutor dacă simți că îți este greu să respecți limitele stabilite.</p></div></article>
+
+        <div class="highlight">
+            <h3>💡 Important de reținut</h3>
+            <p>Nu toate videoclipurile scurte sunt nocive.
+                Contează calitatea conținutului, durata consumului
+                și impactul asupra vieții tale. Efectele diferă
+                de la o persoană la alta.</p>
         </div>
-      </div>
     </section>
 
+    <section class="colored-section" id="solutii">
+        <div class="container section">
+            <span class="section-label">CAPITOLUL 02</span>
+            <h2>🛡️ Devino stăpânul propriului scroll</h2>
+            <p class="subtitle">
+                Zece obiceiuri pentru un echilibru digital mai bun.
+            </p>
 
-    <section class="longform-section section-wrap" id="longform">
-      <div class="section-heading">
-        <div><div class="eyebrow">30% DIN GHID: DESCOPERĂ CONȚINUTUL LONG-FORM</div><h2>Mai puțin scroll automat.<br><span>Mai mult timp pentru idei.</span></h2></div>
-        <p>Long-form înseamnă materiale mai lungi și mai aprofundate: documentare, lecții video, explicații, interviuri, experimente și tutoriale. Durata singură nu garantează calitatea — contează ce înveți și cine a creat materialul.</p>
-      </div>
-      <div class="longform-banner"><div class="longform-play">▶</div><div><span class="mini-label">SCHIMBĂ FELUL ÎN CARE PRIVEȘTI</span><h3>Nu doar urmări. Înțelege, pune întrebări, descoperă.</h3><p>Un material mai lung îți poate prezenta o idee în pași, cu exemple și explicații. Poți opri, relua, lua notițe și verifica informațiile.</p></div></div>
-      <div class="longform-grid">
-        <article class="long-card"><span class="long-icon">🧠</span><h3>Înțelegi mai profund</h3><p>Ai timp să urmărești o explicație completă, să vezi legătura dintre cauză și efect și să înțelegi nu doar răspunsul, ci și de ce este corect.</p></article>
-        <article class="long-card"><span class="long-icon">📚</span><h3>Construiești cunoștințe</h3><p>Lecțiile, documentarele și tutorialele bine realizate pot adăuga informații una peste alta și te pot ajuta să aprofundezi un subiect care te pasionează.</p></article>
-        <article class="long-card"><span class="long-icon">🎯</span><h3>Exersezi atenția susținută</h3><p>Urmărind un material ales intenționat, poți exersa să rămâi cu aceeași idee mai mult timp. Este un exercițiu, nu o garanție automată că atenția se va îmbunătăți.</p></article>
-        <article class="long-card"><span class="long-icon">🛠️</span><h3>Înveți să faci lucruri</h3><p>Un tutorial complet te poate ghida prin etape: cum să desenezi, să gătești, să programezi, să repari sau să înțelegi un experiment.</p></article>
-      </div>
-      <div class="longform-howto"><div><div class="eyebrow">CUM ALEGI BINE?</div><h3>Un mic ghid pentru un video valoros</h3></div><ol><li>Alege un subiect care chiar te interesează.</li><li>Verifică autorul, descrierea și sursele folosite.</li><li>Urmărește cu un scop: ce vrei să afli?</li><li>Ia o pauză dacă obosești; nu trebuie să termini dintr-o dată.</li><li>La final, explică în propriile cuvinte ce ai învățat.</li></ol></div>
-      <div class="time-guidance"><div class="time-stamp">⏱</div><div><h3>Cât short-form este „recomandat” pe zi sau pe săptămână?</h3><p>Nu există o limită medicală universală stabilită special pentru videoclipurile short-form și nici un număr oficial de minute pe săptămână valabil pentru toți elevii. Academia Americană de Pediatrie recomandă familiilor să stabilească un plan media potrivit vârstei și rutinei, urmărind calitatea conținutului și protejând somnul, mișcarea, lectura, temele și timpul cu ceilalți. Pentru copiii de vârstă școlară și adolescenți, timpul de divertisment pe ecran poate varia; părinții pot discuta limite potrivite cu medicul copilului.</p><p class="time-takeaway"><b>Regula Scroll Smart:</b> stabilește împreună cu familia o limită realistă, verific-o zilnic și săptămânal și oprește-te dacă începe să înlocuiască somnul, școala, mișcarea sau relațiile. Nu transforma un număr orientativ într-o competiție.</p></div></div>
+            <div class="tips">
+                <div>01. Stabilește o limită înainte să deschizi aplicația.</div>
+                <div>02. Dezactivează notificările inutile.</div>
+                <div>03. Pune telefonul deoparte când înveți.</div>
+                <div>04. Fă pauze regulate de la ecrane.</div>
+                <div>05. Evită derularea înainte de culcare.</div>
+                <div>06. Alege conținutul în mod intenționat.</div>
+                <div>07. Verifică informațiile din mai multe surse.</div>
+                <div>08. Încearcă activități creative și sport.</div>
+                <div>09. Urmărește tutoriale și documentare de calitate.</div>
+                <div>10. Petrece timp cu familia și prietenii.</div>
+            </div>
+
+            <div class="highlight">
+                <h3>⏱️ Cât timp să petreci pe short-form?</h3>
+                <p>Nu există o limită medicală universală,
+                    dedicată exclusiv videoclipurilor scurte,
+                    potrivită tuturor elevilor.</p>
+
+                <div class="time-grid">
+                    <div>
+                        <strong>15–20 min</strong>
+                        Exemplu de buget zilnic personal
+                    </div>
+                    <div>
+                        <strong>105–140 min</strong>
+                        Echivalentul pentru 7 zile
+                    </div>
+                </div>
+
+                <p>Acesta este un exemplu de organizare,
+                    nu o recomandare medicală oficială.
+                    Ajustează timpul împreună cu familia,
+                    astfel încât să nu neglijezi somnul,
+                    școala, mișcarea și relațiile.</p>
+            </div>
+        </div>
     </section>
 
-    <section class="quiz-section section-wrap" id="quiz">
-      <div class="quiz-intro">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> PROVOCAREA SCROLL SMART</div>
-        <h2>Ai prins ideea?<br><span>Hai să verificăm.</span></h2>
-        <p>15 întrebări: primele 10 despre obiceiuri digitale, apoi 5 despre conținutul long-form. Citește cu răbdare: ai între 30 și 60 de secunde pentru fiecare întrebare, în funcție de dificultate.</p>
-        <div class="quiz-facts"><span>✦ 15 întrebări</span><span>◷ 30–60 secunde</span><span>★ 10 puncte / răspuns corect</span></div>
-      </div>
-      <div class="quiz-shell">
-        <div class="quiz-topline"><span class="quiz-tag">SCROLL SMART QUIZ</span><span id="questionCounter">ÎNTREBAREA 1 / 15</span></div>
-        <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
-        <div id="quizStart" class="quiz-start">
-          <div class="start-symbol">✦</div>
-          <h3>Pregătit să-ți testezi reflexele smart?</h3>
-          <p>Nu te grăbi. Citește enunțul, analizează variantele și alege răspunsul pe care îl consideri corect.</p>
-          <button id="startButton" class="button button-primary" type="button">Începe quizul <span>→</span></button>
+    <section class="container section" id="long-form">
+        <span class="section-label">CAPITOLUL 03</span>
+        <h2>🚀 Long-form: mergi mai în profunzime</h2>
+        <p class="subtitle">
+            Descoperă documentare, tutoriale, lecții video
+            și materiale explicative de calitate.
+        </p>
+
+        <div class="cards">
+            <article class="card">
+                <div class="emoji">💡</div>
+                <h3>Înțelegere aprofundată</h3>
+                <p>Materialele mai lungi pot explica legăturile
+                    dintre idei, cauzele și consecințele unui fenomen.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">🎯</div>
+                <h3>Exersarea concentrării</h3>
+                <p>Urmărirea unei explicații coerente îți oferă
+                    ocazia să rămâi atent la același subiect.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">🛠️</div>
+                <h3>Abilități noi</h3>
+                <p>Tutorialele complete te pot ajuta să înveți
+                    programare, desen, muzică sau alte activități,
+                    pas cu pas.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">🧠</div>
+                <h3>Gândire critică</h3>
+                <p>Explicațiile detaliate îți permit să analizezi
+                    argumente, exemple și perspective diferite.</p>
+            </article>
+
+            <article class="card">
+                <div class="emoji">📖</div>
+                <h3>Curiozitate și memorie</h3>
+                <p>Poți lua notițe, pune întrebări și aplica
+                    ceea ce ai învățat, consolidând informațiile.</p>
+            </article>
         </div>
-        <div id="quizArea" class="quiz-area" hidden>
-          <div class="question-meta"><span id="difficultyLabel" class="difficulty-pill">UȘOR</span><span id="timeLabel" class="time-label">TIMP DE RĂSPUNS</span></div>
-          <div class="timer-row"><div class="timer-number"><span id="timerValue">30</span><small>SEC</small></div><div class="timer-copy"><b id="timerMessage">Ai timp să te gândești.</b><span> Cronometrul se oprește după ce alegi un răspuns.</span></div></div>
-          <h3 id="questionText" class="question-text"></h3>
-          <p id="questionContext" class="question-context"></p>
-          <div id="answers" class="answers-list"></div>
-          <div id="feedback" class="feedback" aria-live="polite"></div>
-          <div class="quiz-controls"><span id="pointsHint">Un răspuns corect = 10 puncte</span><button id="nextButton" class="button button-primary" type="button" disabled>Următoarea întrebare <span>→</span></button></div>
+
+        <div class="highlight">
+            <h3>▶️ Ce poți urmări?</h3>
+            <p>Pe YouTube sau alte platforme potrivite vârstei,
+                caută documentare despre natură, experimente
+                științifice, lecții de istorie, tutoriale creative
+                și explicații despre tehnologie.</p>
+            <p>Long-form nu este automat superior.
+                Alege materiale de calitate, verifică sursele
+                și păstrează un echilibru cu activitățile offline.</p>
         </div>
-        <div id="quizResult" class="quiz-result" hidden>
-          <div class="result-icon">★</div><div class="eyebrow">AI TERMINAT PROVOCAREA</div>
-          <h3 id="resultTitle">Bravo!</h3><p id="resultMessage"></p>
-          <div class="score-display"><strong id="finalScore">0</strong><span>/ 150 puncte</span></div>
-          <div class="result-actions"><button id="restartButton" class="button button-primary" type="button">Reîncepe quizul ↻</button><a class="button button-quiet" href="#obiceiuri">Recitește ghidul ↑</a></div>
-        </div>
-      </div>
     </section>
 
-    <section class="closing section-wrap">
-      <div class="closing-mark">S<span>.</span></div>
-      <div><div class="eyebrow">UN GÂND DE LUAT CU TINE</div><h2>Ridică privirea.<br><span>Lumea e mai mare decât ecranul.</span></h2></div>
-      <p>Folosește tehnologia ca pe un instrument, nu ca pe un program care îți decide fiecare minut.</p>
-    </section>
-  </main>
+    <section class="quiz-section" id="quiz">
+        <div class="container section">
+            <span class="section-label">CAPITOLUL 04</span>
+            <h2>🏆 Marea provocare Scroll Smart</h2>
+            <p class="subtitle">
+                Ai parcurs teoria? Acum testează ce ai învățat!
+            </p>
 
-  <footer class="site-footer"><a class="brand" href="#acasa"><span class="brand-mark">S<span>.</span></span><span>scroll<span class="brand-light">smart</span></span></a><span>Proiect educativ • Informatică • Clasa a XI-a</span><span>Fă alegeri digitale conștiente ✦</span></footer>
+            <div class="quiz-box">
+
+                <div id="intro">
+                    <div class="big-emoji">🎮</div>
+                    <h2>Ești pregătit?</h2>
+                    <p>10 întrebări despre short-form.</p>
+                    <p>5 întrebări despre long-form.</p>
+                    <p>Primești 10 puncte pentru fiecare
+                        răspuns corect.</p>
+
+                    <button id="start" class="button" type="button">
+                        START QUIZ →
+                    </button>
+                </div>
+
+                <div id="joc" hidden>
+                    <div class="quiz-top">
+                        <span id="categorie"></span>
+                        <span id="numar"></span>
+                    </div>
+
+                    <div class="progress">
+                        <div id="bara"></div>
+                    </div>
+
+                    <div class="quiz-top">
+                        <strong id="scor">Scor: 0</strong>
+                        <strong id="timp">⏱ 30s</strong>
+                    </div>
+
+                    <h3 id="intrebare"></h3>
+                    <div id="raspunsuri"></div>
+                    <p id="mesaj" aria-live="polite"></p>
+
+                    <button id="urmatoarea" class="button"
+                        type="button" hidden>
+                        Următoarea întrebare →
+                    </button>
+                </div>
+
+                <div id="final" hidden>
+                    <div class="big-emoji">🏆</div>
+                    <h2>Provocare finalizată!</h2>
+                    <div id="rezultat"></div>
+                    <p id="evaluare"></p>
+                    <p id="categorii"></p>
+                    <button id="restart" class="button" type="button">
+                        Reia quizul ↻
+                    </button>
+                </div>
+
+                <noscript>
+                    Activează JavaScript pentru a putea juca quizul.
+                </noscript>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>SCROLL SMART</h3>
+    <p>Mai puțin scroll automat. Mai multă curiozitate.</p>
+    <p>Proiect educativ • HTML • CSS • JavaScript</p>
+</footer>
+
 </body>
 </html>
